@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1920" height="1080" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1920" height="10" fill="#15803D"/>
+  <text x="40" y="78" font-size="48" font-weight="700" fill="#111827">Smart Sentinel: System Architecture</text>
+  <text x="40" y="122" font-size="26" fill="#4B5563">Five programs coordinated through the Firebase Realtime Database</text>
+  <line x1="40" y1="144" x2="1880" y2="144" stroke="#E5E7EB" stroke-width="2"/>
+  <svg x="40" y="150" width="1840" height="840" viewBox="0 0 1760 980" preserveAspectRatio="xMidYMid meet" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1760" height="980" fill="#FFFFFF"/>
+  <g>
+    <rect x="560" y="40" width="520" height="230" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+    <text x="820" y="112.30000000000001" font-size="22" font-weight="700" fill="#B45309" text-anchor="middle">Firebase Realtime Database</text>
+    <text x="820" y="137.748" font-size="17" fill="#1F2937" text-anchor="middle">/solve  (session start / end)</text>
+    <text x="820" y="162.398" font-size="17" fill="#1F2937" text-anchor="middle">/lastDetected  (check, id, month)</text>
+    <text x="820" y="187.048" font-size="17" fill="#1F2937" text-anchor="middle">/Threshold/value</text>
+    <text x="820" y="211.698" font-size="17" fill="#1F2937" text-anchor="middle">/First · /Second · /students/{id}</text>
+  </g>
+  <g>
+    <rect x="40" y="360" width="400" height="270" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="240" y="439.97499999999997" font-size="22" font-weight="700" fill="#C2410C" text-anchor="middle">1 · Smart Bin (ESP8266)</text>
+    <text x="240" y="465.423" font-size="17" fill="#1F2937" text-anchor="middle">Arduino C++ firmware</text>
+    <text x="240" y="490.073" font-size="17" fill="#1F2937" text-anchor="middle">Load cell + HX711</text>
+    <text x="240" y="514.723" font-size="17" fill="#1F2937" text-anchor="middle">Ultrasonic sensor</text>
+    <text x="240" y="539.373" font-size="17" fill="#1F2937" text-anchor="middle">Servo motor (lid)</text>
+    <text x="240" y="564.023" font-size="17" fill="#1F2937" text-anchor="middle">Green / orange / red LEDs</text>
+  </g>
+  <g>
+    <rect x="560" y="360" width="520" height="160" rx="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="2.5"/>
+    <text x="820" y="421.95" font-size="22" font-weight="700" fill="#0F766E" text-anchor="middle">4 · Face Kiosk  :5173</text>
+    <text x="820" y="447.398" font-size="17" fill="#1F2937" text-anchor="middle">React 18 + face-api.js in the browser</text>
+    <text x="820" y="472.048" font-size="17" fill="#1F2937" text-anchor="middle">Webcam · face matching · lid requests</text>
+  </g>
+  <g>
+    <rect x="560" y="620" width="520" height="130" rx="12" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+    <text x="820" y="679.275" font-size="22" font-weight="700" fill="#15803D" text-anchor="middle">5 · Face Server  :5174</text>
+    <text x="820" y="704.7230000000001" font-size="17" fill="#1F2937" text-anchor="middle">Express · lists and serves student photos</text>
+  </g>
+  <g>
+    <rect x="1220" y="40" width="440" height="230" rx="12" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
+    <text x="1440" y="112.30000000000001" font-size="22" font-weight="700" fill="#1D4ED8" text-anchor="middle">3 · Main Frontend  :5175</text>
+    <text x="1440" y="137.748" font-size="17" fill="#1F2937" text-anchor="middle">React 19 · Vite · Tailwind</text>
+    <text x="1440" y="162.398" font-size="17" fill="#1F2937" text-anchor="middle">Admin pages</text>
+    <text x="1440" y="187.048" font-size="17" fill="#1F2937" text-anchor="middle">Student pages</text>
+    <text x="1440" y="211.698" font-size="17" fill="#1F2937" text-anchor="middle">Public pages</text>
+  </g>
+  <g>
+    <rect x="1220" y="360" width="440" height="200" rx="12" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+    <text x="1440" y="429.625" font-size="22" font-weight="700" fill="#15803D" text-anchor="middle">2 · Main Backend  :5000</text>
+    <text x="1440" y="455.07300000000004" font-size="17" fill="#1F2937" text-anchor="middle">Node.js · Express 5</text>
+    <text x="1440" y="479.723" font-size="17" fill="#1F2937" text-anchor="middle">JWT + bcrypt authentication</text>
+    <text x="1440" y="504.373" font-size="17" fill="#1F2937" text-anchor="middle">REST API · login/logout sync</text>
+  </g>
+  <g>
+    <rect x="1220" y="640" width="440" height="150" rx="12" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2.5"/>
+    <text x="1440" y="696.9499999999999" font-size="22" font-weight="700" fill="#6D28D9" text-anchor="middle">MongoDB</text>
+    <text x="1440" y="722.398" font-size="17" fill="#1F2937" text-anchor="middle">users · complaints</text>
+    <text x="1440" y="747.048" font-size="17" fill="#1F2937" text-anchor="middle">GridFS bucket: images</text>
+  </g>
+  <polyline points="240,360 240,155 560,155" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <rect x="148.95" y="222.75" width="182.10000000000002" height="64.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="240" y="240.96" font-size="15" fill="#374151" text-anchor="middle">toggle /solve</text>
+  <text x="240" y="260.46000000000004" font-size="15" fill="#374151" text-anchor="middle">write waste + fines</text>
+  <text x="240" y="279.96000000000004" font-size="15" fill="#374151" text-anchor="middle">poll check, threshold</text>
+  <polyline points="820,270 820,360" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <rect x="708.7" y="292.5" width="222.60000000000002" height="45" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="820" y="310.71" font-size="15" fill="#374151" text-anchor="middle">listen /solve</text>
+  <text x="820" y="330.21" font-size="15" fill="#374151" text-anchor="middle">write /lastDetected, check</text>
+  <polyline points="820,520 820,620" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="720.85" y="557.25" width="198.3" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="820" y="575.46" font-size="15" fill="#374151" text-anchor="middle">GET photos (/api proxy)</text>
+  <polyline points="1080,440 1220,440" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1102.42" y="383.8" width="95.16000000000001" height="42.4" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1150" y="400.99600000000004" font-size="14" fill="#374151" text-anchor="middle">POST</text>
+  <text x="1150" y="419.196" font-size="14" fill="#374151" text-anchor="middle">/api/sync/*</text>
+  <polyline points="1220,120 1080,120" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1087.3" y="82.25" width="125.4" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1150" y="100.46000000000001" font-size="15" fill="#374151" text-anchor="middle">set /Threshold</text>
+  <polyline points="1440,270 1440,360" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1344.9" y="302.25" width="190.20000000000002" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1440" y="320.46" font-size="15" fill="#374151" text-anchor="middle">REST /api (Vite proxy)</text>
+  <polyline points="1300,360 1300,320 1040,320 1040,270" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <rect x="1083" y="307.25" width="174" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1170" y="325.46" font-size="15" fill="#374151" text-anchor="middle">firebase-admin: sync</text>
+  <polyline points="1440,560 1440,640" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1365.15" y="587.25" width="149.70000000000002" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1440" y="605.46" font-size="15" fill="#374151" text-anchor="middle">Mongoose + GridFS</text>
+  <polyline points="1080,700 1220,700" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1119.7" y="667.25" width="60.6" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1150" y="685.46" font-size="15" fill="#374151" text-anchor="middle">GridFS</text>
+  <g>
+    <rect x="40" y="700" width="400" height="90" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2.5"/>
+    <text x="240" y="739.4" font-size="20" font-weight="700" fill="#475569" text-anchor="middle">Student</text>
+    <text x="240" y="763.1039999999999" font-size="16" fill="#1F2937" text-anchor="middle">hand near bin · face at kiosk</text>
+  </g>
+  <polyline points="240,700 240,630" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="1220" y="830" width="440" height="70" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2.5"/>
+    <text x="1440" y="871" font-size="20" font-weight="700" fill="#475569" text-anchor="middle">Admin / Student (browser)</text>
+  </g>
+  <polyline points="1660,865 1700,865 1700,155 1660,155" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1677.8" y="487.25" width="44.400000000000006" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1700" y="505.46" font-size="15" fill="#374151" text-anchor="middle">uses</text>
+  <text x="40" y="948" font-size="16" font-weight="700" fill="#1F2937">Legend</text>
+  <rect x="130" y="930" width="28" height="24" rx="5" fill="#FFEDD5" stroke="#C2410C" stroke-width="2"/>
+  <text x="168" y="948" font-size="16" fill="#1F2937">Hardware / firmware</text>
+  <rect x="362.16" y="930" width="28" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="400.16" y="948" font-size="16" fill="#1F2937">Firebase Realtime Database</text>
+  <rect x="654.8" y="930" width="28" height="24" rx="5" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+  <text x="692.8" y="948" font-size="16" fill="#1F2937">Backend services (Node.js)</text>
+  <rect x="947.4399999999999" y="930" width="28" height="24" rx="5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="985.4399999999999" y="948" font-size="16" fill="#1F2937">Web frontend (React)</text>
+  <rect x="1188.24" y="930" width="28" height="24" rx="5" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+  <text x="1226.24" y="948" font-size="16" fill="#1F2937">Face kiosk (face-api.js)</text>
+  <rect x="1463.6" y="930" width="28" height="24" rx="5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+  <text x="1501.6" y="948" font-size="16" fill="#1F2937">MongoDB</text>
+
+
+  </svg>
+  <text x="40" y="1060" font-size="18" fill="#6B7280">Smart Sentinel · IoT-Based Food Wastage Monitoring and Fine System in Hostel Mess</text>
+  <text x="1880" y="1060" font-size="18" fill="#6B7280" text-anchor="end">01-system-architecture</text>
+</svg>

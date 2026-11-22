@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1920" height="1080" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1920" height="10" fill="#15803D"/>
+  <text x="40" y="78" font-size="48" font-weight="700" fill="#111827">Smart Bin: Hardware Block Diagram</text>
+  <text x="40" y="122" font-size="26" fill="#4B5563">ESP8266 pin assignments as defined in the firmware</text>
+  <line x1="40" y1="144" x2="1880" y2="144" stroke="#E5E7EB" stroke-width="2"/>
+  <svg x="40" y="150" width="1840" height="840" viewBox="0 0 1560 880" preserveAspectRatio="xMidYMid meet" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1560" height="880" fill="#FFFFFF"/>
+  <g>
+    <rect x="620" y="40" width="420" height="110" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+    <text x="830" y="89.275" font-size="22" font-weight="700" fill="#B45309" text-anchor="middle">Firebase Realtime Database</text>
+    <text x="830" y="114.72299999999998" font-size="17" fill="#1F2937" text-anchor="middle">over Wi-Fi</text>
+  </g>
+  <g>
+    <rect x="620" y="250" width="420" height="420" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="830" y="393.84999999999997" font-size="26" font-weight="700" fill="#C2410C" text-anchor="middle">ESP8266 board</text>
+    <text x="830" y="420.698" font-size="17" fill="#1F2937" text-anchor="middle">Runs Sem5_Edai2.ino</text>
+    <text x="830" y="445.34799999999996" font-size="17" fill="#1F2937" text-anchor="middle">Wi-Fi (station mode)</text>
+    <text x="830" y="469.99799999999993" font-size="17" fill="#1F2937" text-anchor="middle">Serial 115200 baud</text>
+    <text x="830" y="494.6479999999999" font-size="17" fill="#1F2937" text-anchor="middle"></text>
+    <text x="830" y="519.2979999999999" font-size="17" fill="#1F2937" text-anchor="middle">D1 · D2 · D3 · D4</text>
+    <text x="830" y="543.948" font-size="17" fill="#1F2937" text-anchor="middle">D5 · D6 · D7 · D8</text>
+  </g>
+  <polyline points="830,250 830,150" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <rect x="730.85" y="187.25" width="198.3" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="830" y="205.46" font-size="15" fill="#374151" text-anchor="middle">FirebaseESP8266 library</text>
+  <g>
+    <rect x="40" y="280" width="230" height="110" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="155" y="330.72499999999997" font-size="22" font-weight="700" fill="#C2410C" text-anchor="middle">Load cell</text>
+    <text x="155" y="354.08500000000004" font-size="15" fill="#1F2937" text-anchor="middle">capacity not documented</text>
+  </g>
+  <g>
+    <rect x="330" y="280" width="200" height="110" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="430" y="330.72499999999997" font-size="22" font-weight="700" fill="#C2410C" text-anchor="middle">HX711</text>
+    <text x="430" y="354.08500000000004" font-size="15" fill="#1F2937" text-anchor="middle">24-bit ADC + amp</text>
+  </g>
+  <polyline points="270,335 330,335" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polyline points="530,315 620,315" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="534.98" y="282.9" width="80.04" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="575" y="300.096" font-size="14" fill="#374151" text-anchor="middle">DOUT → D2</text>
+  <polyline points="620,365 530,365" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="538.76" y="375.9" width="72.48" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="575" y="393.096" font-size="14" fill="#374151" text-anchor="middle">SCK ← D1</text>
+  <g>
+    <rect x="220" y="490" width="310" height="130" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="375" y="539.85" font-size="22" font-weight="700" fill="#C2410C" text-anchor="middle">Ultrasonic sensor</text>
+    <text x="375" y="563.21" font-size="15" fill="#1F2937" text-anchor="middle">model not documented</text>
+    <text x="375" y="584.96" font-size="15" fill="#1F2937" text-anchor="middle">hand if distance &lt; 10 cm</text>
+  </g>
+  <polyline points="620,525 530,525" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="534.98" y="492.9" width="80.04" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="575" y="510.096" font-size="14" fill="#374151" text-anchor="middle">TRIG ← D6</text>
+  <polyline points="530,585 620,585" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="534.98" y="595.9" width="80.04" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="575" y="613.096" font-size="14" fill="#374151" text-anchor="middle">ECHO → D7</text>
+  <g>
+    <rect x="1180" y="260" width="330" height="110" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="1345" y="299.84999999999997" font-size="22" font-weight="700" fill="#C2410C" text-anchor="middle">Servo motor (lid)</text>
+    <text x="1345" y="323.21000000000004" font-size="15" fill="#1F2937" text-anchor="middle">0° when check = true</text>
+    <text x="1345" y="344.96000000000004" font-size="15" fill="#1F2937" text-anchor="middle">180° when check = false</text>
+  </g>
+  <polyline points="1040,315 1180,315" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1073.76" y="282.9" width="72.48" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1110" y="300.096" font-size="14" fill="#374151" text-anchor="middle">D5 (PWM)</text>
+  <g>
+    <rect x="1180" y="395" width="330" height="70" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="1345" y="425.25" font-size="18" font-weight="700" fill="#C2410C" text-anchor="middle">Green LED</text>
+    <text x="1345" y="446.16599999999994" font-size="14" fill="#1F2937" text-anchor="middle">student recognised / lid open</text>
+  </g>
+  <polyline points="1040,430 1180,430" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1096.44" y="399.9" width="27.12" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1110" y="417.096" font-size="14" fill="#374151" text-anchor="middle">D8</text>
+  <g>
+    <rect x="1180" y="485" width="330" height="70" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="1345" y="515.25" font-size="18" font-weight="700" fill="#C2410C" text-anchor="middle">Orange LED</text>
+    <text x="1345" y="536.1659999999999" font-size="14" fill="#1F2937" text-anchor="middle">/solve switched to true</text>
+  </g>
+  <polyline points="1040,520 1180,520" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1096.44" y="489.9" width="27.12" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1110" y="507.096" font-size="14" fill="#374151" text-anchor="middle">D4</text>
+  <g>
+    <rect x="1180" y="575" width="330" height="70" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="1345" y="605.25" font-size="18" font-weight="700" fill="#C2410C" text-anchor="middle">Red LED</text>
+    <text x="1345" y="626.1659999999999" font-size="14" fill="#1F2937" text-anchor="middle">/solve switched to false</text>
+  </g>
+  <polyline points="1040,610 1180,610" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="1096.44" y="579.9" width="27.12" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1110" y="597.096" font-size="14" fill="#374151" text-anchor="middle">D3</text>
+  <g>
+    <rect x="40" y="720" width="1470" height="70" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="9 6"/>
+    <text x="775" y="760.1039999999999" font-size="16" fill="#1F2937" text-anchor="middle">Pin labels are taken from the firmware. Power supply, component models and physical wiring are not documented in the repository.</text>
+  </g>
+  <text x="40" y="848" font-size="16" font-weight="700" fill="#1F2937">Legend</text>
+  <rect x="130" y="830" width="28" height="24" rx="5" fill="#FFEDD5" stroke="#C2410C" stroke-width="2"/>
+  <text x="168" y="848" font-size="16" fill="#1F2937">Hardware / firmware</text>
+  <rect x="362.16" y="830" width="28" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="400.16" y="848" font-size="16" fill="#1F2937">Firebase Realtime Database</text>
+  <rect x="654.8" y="830" width="28" height="24" rx="5" fill="#F9FAFB" stroke="#6B7280" stroke-width="2"/>
+  <text x="692.8" y="848" font-size="16" fill="#1F2937">Note</text>
+  <line x1="757.3599999999999" y1="842" x2="801.3599999999999" y2="842" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="811.3599999999999" y="848" font-size="16" fill="#1F2937">signal / data direction</text>
+
+
+  </svg>
+  <text x="40" y="1060" font-size="18" fill="#6B7280">Smart Sentinel · IoT-Based Food Wastage Monitoring and Fine System in Hostel Mess</text>
+  <text x="1880" y="1060" font-size="18" fill="#6B7280" text-anchor="end">02-hardware-block-diagram</text>
+</svg>

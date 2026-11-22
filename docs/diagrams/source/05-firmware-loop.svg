@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1200" viewBox="0 0 1780 1200" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1780" height="1200" fill="#FFFFFF"/>
+  <g>
+    <rect x="320" y="30" width="400" height="70" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="520" y="71" font-size="20" font-weight="700" fill="#C2410C" text-anchor="middle">loop() starts</text>
+  </g>
+  <polyline points="520,100 520,140" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="300" y="140" width="440" height="80" rx="12" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+    <text x="520" y="173.09799999999998" font-size="17" fill="#1F2937" text-anchor="middle">Print HX711 readings (debug)</text>
+    <text x="520" y="197.748" font-size="17" fill="#1F2937" text-anchor="middle">power_down · 100 ms · power_up</text>
+  </g>
+  <polyline points="520,220 520,260" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="300" y="260" width="440" height="60" rx="12" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+    <text x="520" y="295.423" font-size="17" fill="#1F2937" text-anchor="middle">distance = getDistance()</text>
+  </g>
+  <polyline points="520,320 520,350" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polygon points="520,350 670,410 520,470 370,410" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+  <text x="520" y="404.2625" font-size="17" font-weight="600" fill="#1F2937" text-anchor="middle">distance</text>
+  <text x="520" y="427.2125" font-size="17" font-weight="600" fill="#1F2937" text-anchor="middle">&lt; 10 cm ?</text>
+  <polyline points="670,410 820,410" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="681.85" y="379.25" width="36.3" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="700" y="397.46" font-size="15" fill="#374151" text-anchor="middle">yes</text>
+  <g>
+    <rect x="820" y="360" width="460" height="100" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+    <text x="1050" y="403.098" font-size="17" fill="#1F2937" text-anchor="middle">read /solve, invert, write back</text>
+    <text x="1050" y="427.748" font-size="17" fill="#1F2937" text-anchor="middle">true → orange LED · false → red LED</text>
+  </g>
+  <polyline points="1050,460 1050,505 530,505" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polyline points="520,470 520,540" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="481.9" y="487.25" width="28.200000000000003" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="496" y="505.46" font-size="15" fill="#374151" text-anchor="middle">no</text>
+  <g>
+    <rect x="300" y="540" width="440" height="60" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+    <text x="520" y="575.423" font-size="17" fill="#1F2937" text-anchor="middle">read /lastDetected/check</text>
+  </g>
+  <polyline points="520,600 520,630" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polygon points="520,630 680,690 520,750 360,690" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+  <text x="520" y="684.2624999999999" font-size="17" font-weight="600" fill="#1F2937" text-anchor="middle">check ≠</text>
+  <text x="520" y="707.2125" font-size="17" font-weight="600" fill="#1F2937" text-anchor="middle">lastCheck ?</text>
+  <polyline points="360,690 120,690 120,1080 320,1080" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="215.9" y="659.25" width="28.200000000000003" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="230" y="677.46" font-size="15" fill="#374151" text-anchor="middle">no</text>
+  <polyline points="520,750 520,790" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="473.85" y="757.25" width="36.3" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="492" y="775.46" font-size="15" fill="#374151" text-anchor="middle">yes</text>
+  <polygon points="520,790 670,850 520,910 370,850" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+  <text x="520" y="844.2624999999999" font-size="17" font-weight="600" fill="#1F2937" text-anchor="middle">check</text>
+  <text x="520" y="867.2125" font-size="17" font-weight="600" fill="#1F2937" text-anchor="middle">= true ?</text>
+  <polyline points="670,850 820,850" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="681.85" y="819.25" width="36.3" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="700" y="837.46" font-size="15" fill="#374151" text-anchor="middle">yes</text>
+  <g>
+    <rect x="820" y="790" width="460" height="120" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="1050" y="831.35" font-size="20" font-weight="700" fill="#C2410C" text-anchor="middle">Open</text>
+    <text x="1050" y="856.0980000000001" font-size="17" fill="#1F2937" text-anchor="middle">green LED · servo 0° · wait 2 s</text>
+    <text x="1050" y="880.748" font-size="17" fill="#1F2937" text-anchor="middle">initialWeight → /First</text>
+  </g>
+  <polyline points="520,910 520,950 820,950" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="645.9" y="919.25" width="28.200000000000003" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="660" y="937.46" font-size="15" fill="#374151" text-anchor="middle">no</text>
+  <g>
+    <rect x="820" y="930" width="460" height="130" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="1050" y="976.35" font-size="20" font-weight="700" fill="#C2410C" text-anchor="middle">Close and measure</text>
+    <text x="1050" y="1001.0980000000001" font-size="17" fill="#1F2937" text-anchor="middle">servo 180° · wait 2 s · /Second</text>
+    <text x="1050" y="1025.748" font-size="17" fill="#1F2937" text-anchor="middle">waste and fine → Firebase</text>
+  </g>
+  <g>
+    <rect x="320" y="1050" width="400" height="60" rx="12" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+    <text x="520" y="1085.423" font-size="17" fill="#1F2937" text-anchor="middle">lastCheck = check · delay(300)</text>
+  </g>
+  <polyline points="1050,1060 1050,1080 720,1080" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polyline points="1280,850 1310,850 1310,1080 1058,1080" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polyline points="320,1100 60,1100 60,65 320,65" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="29.700000000000003" y="567.25" width="60.6" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="60" y="585.46" font-size="15" fill="#374151" text-anchor="middle">repeat</text>
+  <g>
+    <rect x="1360" y="360" width="390" height="210" rx="12" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2.5" stroke-dasharray="9 6"/>
+    <text x="1555" y="416.625" font-size="20" font-weight="700" fill="#B91C1C" text-anchor="middle">Known issues</text>
+    <text x="1555" y="439.285" font-size="15" fill="#1F2937" text-anchor="middle">No echo → 0 cm → treated as a hand</text>
+    <text x="1555" y="461.035" font-size="15" fill="#1F2937" text-anchor="middle">No debounce: held hand re-toggles</text>
+    <text x="1555" y="482.785" font-size="15" fill="#1F2937" text-anchor="middle">Stray ";" after two Firebase reads</text>
+    <text x="1555" y="504.535" font-size="15" fill="#1F2937" text-anchor="middle">Blocking delays (2 s, 300 ms)</text>
+    <text x="1555" y="526.285" font-size="15" fill="#1F2937" text-anchor="middle">No Wi-Fi reconnect handling</text>
+  </g>
+  <text x="40" y="1168" font-size="16" font-weight="700" fill="#1F2937">Legend</text>
+  <rect x="130" y="1150" width="28" height="24" rx="5" fill="#FFEDD5" stroke="#C2410C" stroke-width="2"/>
+  <text x="168" y="1168" font-size="16" fill="#1F2937">Hardware / firmware</text>
+  <rect x="362.16" y="1150" width="28" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="400.16" y="1168" font-size="16" fill="#1F2937">Firebase Realtime Database</text>
+  <rect x="654.8" y="1150" width="28" height="24" rx="5" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <text x="692.8" y="1168" font-size="16" fill="#1F2937">Processing step</text>
+  <rect x="852.4" y="1150" width="28" height="24" rx="5" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2"/>
+  <text x="890.4" y="1168" font-size="16" fill="#1F2937">Inactive / known issue</text>
+
+</svg>

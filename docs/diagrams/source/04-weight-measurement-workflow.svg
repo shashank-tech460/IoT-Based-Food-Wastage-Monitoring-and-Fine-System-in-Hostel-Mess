@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1610" height="740" viewBox="0 0 1610 740" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1610" height="740" fill="#FFFFFF"/>
+  <g>
+    <rect x="40" y="60" width="330" height="130" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+    <text x="205" y="107.5" font-size="19" font-weight="700" fill="#B45309" text-anchor="middle">/lastDetected/check → true</text>
+    <text x="205" y="130.854" font-size="16" fill="#1F2937" text-anchor="middle">set by face kiosk</text>
+    <text x="205" y="154.054" font-size="16" fill="#1F2937" text-anchor="middle">(student recognised)</text>
+    <circle cx="59" cy="79" r="15" fill="#111827"/>
+    <text x="59" y="85" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  </g>
+  <g>
+    <rect x="430" y="60" width="330" height="130" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="595" y="107.5" font-size="19" font-weight="700" fill="#C2410C" text-anchor="middle">Green LED on, servo 0°</text>
+    <text x="595" y="130.854" font-size="16" fill="#1F2937" text-anchor="middle">comment in code: "opening"</text>
+    <text x="595" y="154.054" font-size="16" fill="#1F2937" text-anchor="middle">wait 2 s</text>
+    <circle cx="449" cy="79" r="15" fill="#111827"/>
+    <text x="449" y="85" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  </g>
+  <polyline points="370,125 430,125" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="820" y="60" width="330" height="130" rx="12" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+    <text x="985" y="107.5" font-size="19" font-weight="700" fill="#334155" text-anchor="middle">Initial weight</text>
+    <text x="985" y="130.854" font-size="16" fill="#1F2937" text-anchor="middle">initialWeight = get_units(10)</text>
+    <text x="985" y="154.054" font-size="16" fill="#1F2937" text-anchor="middle">average of 10 readings</text>
+    <circle cx="839" cy="79" r="15" fill="#111827"/>
+    <text x="839" y="85" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  </g>
+  <polyline points="760,125 820,125" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="1210" y="60" width="330" height="130" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+    <text x="1375" y="119.1" font-size="19" font-weight="700" fill="#B45309" text-anchor="middle">Write /First</text>
+    <text x="1375" y="142.454" font-size="16" fill="#1F2937" text-anchor="middle">initial weight (debug value)</text>
+    <circle cx="1229" cy="79" r="15" fill="#111827"/>
+    <text x="1229" y="85" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  </g>
+  <polyline points="1150,125 1210,125" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="520" y="260" width="680" height="70" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2.5"/>
+    <text x="860" y="300.40000000000003" font-size="18" font-weight="700" fill="#475569" text-anchor="middle">Student throws food into the bin, then logs out at the kiosk</text>
+  </g>
+  <polyline points="1375,190 1375,295 1200,295" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polyline points="520,295 205,295 205,400" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="40" y="400" width="330" height="130" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+    <text x="205" y="459.1" font-size="19" font-weight="700" fill="#B45309" text-anchor="middle">/lastDetected/check → false</text>
+    <text x="205" y="482.454" font-size="16" fill="#1F2937" text-anchor="middle">student logged out</text>
+    <circle cx="59" cy="419" r="15" fill="#111827"/>
+    <text x="59" y="425" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+  </g>
+  <g>
+    <rect x="430" y="400" width="330" height="130" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="595" y="447.5" font-size="19" font-weight="700" fill="#C2410C" text-anchor="middle">Servo 180°, green LED off</text>
+    <text x="595" y="470.854" font-size="16" fill="#1F2937" text-anchor="middle">comment in code: "closing"</text>
+    <text x="595" y="494.054" font-size="16" fill="#1F2937" text-anchor="middle">wait 2 s</text>
+    <circle cx="449" cy="419" r="15" fill="#111827"/>
+    <text x="449" y="425" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+  </g>
+  <polyline points="370,465 430,465" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="820" y="400" width="330" height="130" rx="12" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+    <text x="985" y="447.5" font-size="19" font-weight="700" fill="#334155" text-anchor="middle">Final weight</text>
+    <text x="985" y="470.854" font-size="16" fill="#1F2937" text-anchor="middle">finalWeight = get_units(10)</text>
+    <text x="985" y="494.054" font-size="16" fill="#1F2937" text-anchor="middle">write /Second</text>
+    <circle cx="839" cy="419" r="15" fill="#111827"/>
+    <text x="839" y="425" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+  </g>
+  <polyline points="760,465 820,465" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="1210" y="400" width="330" height="130" rx="12" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+    <text x="1375" y="447.5" font-size="19" font-weight="700" fill="#334155" text-anchor="middle">Waste for this disposal</text>
+    <text x="1375" y="470.854" font-size="16" fill="#1F2937" text-anchor="middle">|  |final| − |initial|  |</text>
+    <text x="1375" y="494.054" font-size="16" fill="#1F2937" text-anchor="middle">added to month/waste</text>
+    <circle cx="1229" cy="419" r="15" fill="#111827"/>
+    <text x="1229" y="425" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+  </g>
+  <polyline points="1150,465 1210,465" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="40" y="580" width="1530" height="70" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="9 6"/>
+    <text x="805" y="620.1039999999999" font-size="16" fill="#1F2937" text-anchor="middle">Source: Sem5_Edai2.ino lines 185–233. Because both readings include the bin and earlier waste, their difference is the new waste. Unit is unverified.</text>
+  </g>
+  <text x="40" y="708" font-size="16" font-weight="700" fill="#1F2937">Legend</text>
+  <rect x="130" y="690" width="28" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="168" y="708" font-size="16" fill="#1F2937">Firebase Realtime Database</text>
+  <rect x="422.64" y="690" width="28" height="24" rx="5" fill="#FFEDD5" stroke="#C2410C" stroke-width="2"/>
+  <text x="460.64" y="708" font-size="16" fill="#1F2937">Hardware / firmware</text>
+  <rect x="654.8" y="690" width="28" height="24" rx="5" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <text x="692.8" y="708" font-size="16" fill="#1F2937">Processing step</text>
+  <rect x="852.4" y="690" width="28" height="24" rx="5" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+  <text x="890.4" y="708" font-size="16" fill="#1F2937">Person</text>
+
+</svg>

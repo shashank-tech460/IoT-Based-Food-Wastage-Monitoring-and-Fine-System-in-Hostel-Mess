@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1920" height="1080" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1920" height="10" fill="#15803D"/>
+  <text x="40" y="78" font-size="48" font-weight="700" fill="#111827">Student Identification and Fine Generation</text>
+  <text x="40" y="122" font-size="26" fill="#4B5563">Active path: fine calculated on the ESP8266 per disposal</text>
+  <line x1="40" y1="144" x2="1880" y2="144" stroke="#E5E7EB" stroke-width="2"/>
+  <svg x="40" y="150" width="1840" height="840" viewBox="0 0 1580 820" preserveAspectRatio="xMidYMid meet" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1580" height="820" fill="#FFFFFF"/>
+  <g>
+    <rect x="40" y="60" width="330" height="110" rx="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="2.5"/>
+    <text x="205" y="97.8" font-size="20" font-weight="700" fill="#0F766E" text-anchor="middle">Face matched</text>
+    <text x="205" y="121.50399999999999" font-size="16" fill="#1F2937" text-anchor="middle">studentId identified</text>
+    <text x="205" y="144.704" font-size="16" fill="#1F2937" text-anchor="middle">by face kiosk</text>
+    <circle cx="59" cy="79" r="15" fill="#111827"/>
+    <text x="59" y="85" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  </g>
+  <g>
+    <rect x="430" y="60" width="330" height="110" rx="12" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+    <text x="595" y="97.8" font-size="20" font-weight="700" fill="#15803D" text-anchor="middle">Login sync</text>
+    <text x="595" y="121.50399999999999" font-size="16" fill="#1F2937" text-anchor="middle">MongoDB month totals</text>
+    <text x="595" y="144.704" font-size="16" fill="#1F2937" text-anchor="middle">→ /lastDetected/month</text>
+    <circle cx="449" cy="79" r="15" fill="#111827"/>
+    <text x="449" y="85" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  </g>
+  <polyline points="370,115 430,115" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="820" y="60" width="330" height="110" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="985" y="97.8" font-size="20" font-weight="700" fill="#C2410C" text-anchor="middle">Lid opens</text>
+    <text x="985" y="121.50399999999999" font-size="16" fill="#1F2937" text-anchor="middle">check = true</text>
+    <text x="985" y="144.704" font-size="16" fill="#1F2937" text-anchor="middle">initial weight</text>
+    <circle cx="839" cy="79" r="15" fill="#111827"/>
+    <text x="839" y="85" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  </g>
+  <polyline points="760,115 820,115" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="1210" y="60" width="330" height="110" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="1375" y="97.8" font-size="20" font-weight="700" fill="#C2410C" text-anchor="middle">Lid closes</text>
+    <text x="1375" y="121.50399999999999" font-size="16" fill="#1F2937" text-anchor="middle">check = false</text>
+    <text x="1375" y="144.704" font-size="16" fill="#1F2937" text-anchor="middle">final weight</text>
+    <circle cx="1229" cy="79" r="15" fill="#111827"/>
+    <text x="1229" y="85" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  </g>
+  <polyline points="1150,115 1210,115" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="1210" y="240" width="330" height="110" rx="12" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+    <text x="1375" y="277.8" font-size="20" font-weight="700" fill="#334155" text-anchor="middle">Waste</text>
+    <text x="1375" y="301.504" font-size="16" fill="#1F2937" text-anchor="middle">waste = |final − initial|</text>
+    <text x="1375" y="324.704" font-size="16" fill="#1F2937" text-anchor="middle">month.waste += waste</text>
+    <circle cx="1229" cy="259" r="15" fill="#111827"/>
+    <text x="1229" y="265" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+  </g>
+  <polyline points="1375,170 1375,240" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polygon points="985,235 1135,295 985,355 835,295" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+  <text x="985" y="289.2625" font-size="17" font-weight="600" fill="#1F2937" text-anchor="middle">waste &gt;</text>
+  <text x="985" y="312.2125" font-size="17" font-weight="600" fill="#1F2937" text-anchor="middle">threshold ?</text>
+  <polyline points="1210,295 1135,295" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="430" y="240" width="330" height="110" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+    <text x="595" y="277.8" font-size="20" font-weight="700" fill="#C2410C" text-anchor="middle">Add fine (ESP8266)</text>
+    <text x="595" y="301.504" font-size="16" fill="#1F2937" text-anchor="middle">pending += (waste −</text>
+    <text x="595" y="324.704" font-size="16" fill="#1F2937" text-anchor="middle">threshold) × 10</text>
+    <circle cx="449" cy="259" r="15" fill="#111827"/>
+    <text x="449" y="265" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+  </g>
+  <polyline points="835,295 760,295" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="779.85" y="264.25" width="36.3" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="798" y="282.46" font-size="15" fill="#374151" text-anchor="middle">yes</text>
+  <g>
+    <rect x="820" y="420" width="330" height="80" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2.5"/>
+    <text x="985" y="454.52500000000003" font-size="18" font-weight="700" fill="#6B7280" text-anchor="middle">No fine</text>
+    <text x="985" y="476.485" font-size="15" fill="#1F2937" text-anchor="middle">waste still recorded</text>
+  </g>
+  <polyline points="985,355 985,420" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="995.9" y="375.25" width="28.200000000000003" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1010" y="393.46" font-size="15" fill="#374151" text-anchor="middle">no</text>
+  <g>
+    <rect x="40" y="240" width="330" height="110" rx="12" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+    <text x="205" y="277.8" font-size="20" font-weight="700" fill="#15803D" text-anchor="middle">Logout sync</text>
+    <text x="205" y="301.504" font-size="16" fill="#1F2937" text-anchor="middle">wait ~6 s, poll Firebase</text>
+    <text x="205" y="324.704" font-size="16" fill="#1F2937" text-anchor="middle">→ MongoDB monthlyData</text>
+    <circle cx="59" cy="259" r="15" fill="#111827"/>
+    <text x="59" y="265" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+  </g>
+  <polyline points="430,295 370,295" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polyline points="820,460 290,460 290,350" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="40" y="560" width="330" height="110" rx="12" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
+    <text x="205" y="597.8" font-size="20" font-weight="700" fill="#1D4ED8" text-anchor="middle">Portal shows fine</text>
+    <text x="205" y="621.5039999999999" font-size="16" fill="#1F2937" text-anchor="middle">student: pending / paid</text>
+    <text x="205" y="644.704" font-size="16" fill="#1F2937" text-anchor="middle">admin: analytics</text>
+    <circle cx="59" cy="579" r="15" fill="#111827"/>
+    <text x="59" y="585" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+  </g>
+  <polyline points="130,350 130,560" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="430" y="560" width="330" height="110" rx="12" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
+    <text x="595" y="597.8" font-size="20" font-weight="700" fill="#1D4ED8" text-anchor="middle">Admin: Mark as Paid</text>
+    <text x="595" y="621.5039999999999" font-size="16" fill="#1F2937" text-anchor="middle">pending → finesCollected</text>
+    <text x="595" y="644.704" font-size="16" fill="#1F2937" text-anchor="middle">(all months)</text>
+    <circle cx="449" cy="579" r="15" fill="#111827"/>
+    <text x="449" y="585" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
+  </g>
+  <polyline points="370,615 430,615" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="860" y="560" width="680" height="160" rx="12" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2.5" stroke-dasharray="9 6"/>
+    <text x="1200" y="613.0749999999999" font-size="19" font-weight="700" fill="#B91C1C" text-anchor="middle">Other fine code (not in the active path)</text>
+    <text x="1200" y="635.385" font-size="15" fill="#1F2937" text-anchor="middle">Backend waste processor: same × 10 formula, but listens to</text>
+    <text x="1200" y="657.135" font-size="15" fill="#1F2937" text-anchor="middle">/lastDetected/month/weight, which the firmware never writes</text>
+    <text x="1200" y="678.885" font-size="15" fill="#1F2937" text-anchor="middle">Frontend updateStudentWasteData: × 0.1 cumulative, never called</text>
+  </g>
+  <text x="40" y="788" font-size="16" font-weight="700" fill="#1F2937">Legend</text>
+  <rect x="130" y="770" width="28" height="24" rx="5" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+  <text x="168" y="788" font-size="16" fill="#1F2937">Face kiosk (face-api.js)</text>
+  <rect x="405.36" y="770" width="28" height="24" rx="5" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+  <text x="443.36" y="788" font-size="16" fill="#1F2937">Backend services (Node.js)</text>
+  <rect x="698" y="770" width="28" height="24" rx="5" fill="#FFEDD5" stroke="#C2410C" stroke-width="2"/>
+  <text x="736" y="788" font-size="16" fill="#1F2937">Hardware / firmware</text>
+  <rect x="930.1600000000001" y="770" width="28" height="24" rx="5" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <text x="968.1600000000001" y="788" font-size="16" fill="#1F2937">Processing step</text>
+  <rect x="1127.7600000000002" y="770" width="28" height="24" rx="5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="1165.7600000000002" y="788" font-size="16" fill="#1F2937">Web frontend (React)</text>
+  <rect x="1368.5600000000002" y="770" width="28" height="24" rx="5" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2"/>
+  <text x="1406.5600000000002" y="788" font-size="16" fill="#1F2937">Inactive / known issue</text>
+
+
+  </svg>
+  <text x="40" y="1060" font-size="18" fill="#6B7280">Smart Sentinel · IoT-Based Food Wastage Monitoring and Fine System in Hostel Mess</text>
+  <text x="1880" y="1060" font-size="18" fill="#6B7280" text-anchor="end">09-fine-generation</text>
+</svg>

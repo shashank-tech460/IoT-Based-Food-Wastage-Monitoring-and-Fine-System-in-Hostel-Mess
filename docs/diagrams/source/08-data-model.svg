@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1740" height="980" viewBox="0 0 1740 980" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1740" height="980" fill="#FFFFFF"/>
+  <text x="40" y="45" font-size="26" font-weight="700" fill="#6D28D9" text-anchor="start">MongoDB</text>
+  <g>
+    <rect x="40" y="70" width="380" height="400" rx="12" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2.5"/>
+    <text x="58" y="113.475" font-size="22" font-weight="700" fill="#6D28D9" text-anchor="start">users</text>
+    <text x="58" y="136.83499999999998" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">_id          ObjectId</text>
+    <text x="58" y="158.58499999999998" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">name         String</text>
+    <text x="58" y="180.33499999999998" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">email        String  unique</text>
+    <text x="58" y="202.08499999999998" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">password     String  (bcrypt)</text>
+    <text x="58" y="223.83499999999998" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">role         student | admin</text>
+    <text x="58" y="245.58499999999998" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">studentId    String  (not unique)</text>
+    <text x="58" y="267.335" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">college      String</text>
+    <text x="58" y="289.085" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">roomNumber   String</text>
+    <text x="58" y="310.835" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">photo        GridFS id</text>
+    <text x="58" y="332.585" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">waste        Number</text>
+    <text x="58" y="354.335" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">totalFine    Number</text>
+    <text x="58" y="376.085" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">pendingFine  Number</text>
+    <text x="58" y="397.835" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">score        Number</text>
+    <text x="58" y="419.585" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">monthlyData  [ ... ]</text>
+    <text x="58" y="441.335" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">createdAt / updatedAt</text>
+  </g>
+  <g>
+    <rect x="480" y="70" width="360" height="250" rx="12" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2.5"/>
+    <text x="498" y="114" font-size="20" font-weight="700" fill="#6D28D9" text-anchor="start">monthlyData (embedded)</text>
+    <text x="498" y="136.66" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">year            Number</text>
+    <text x="498" y="158.41" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">month           1–12</text>
+    <text x="498" y="180.16" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">waste           Number</text>
+    <text x="498" y="201.91" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">weight          Number</text>
+    <text x="498" y="223.66" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">finesCollected  Number</text>
+    <text x="498" y="245.41" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">finesPending    Number</text>
+    <text x="498" y="267.16" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">totalFines      Number</text>
+    <text x="498" y="288.91" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">score           Number</text>
+  </g>
+  <polyline points="420,330 450,330 450,195 480,195" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="413.76" y="249.9" width="72.48" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="450" y="267.096" font-size="14" fill="#374151" text-anchor="middle">1 : many</text>
+  <g>
+    <rect x="40" y="540" width="380" height="270" rx="12" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2.5"/>
+    <text x="58" y="583.725" font-size="22" font-weight="700" fill="#6D28D9" text-anchor="start">complaints</text>
+    <text x="58" y="607.085" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">student      → users._id</text>
+    <text x="58" y="628.835" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">subject      String</text>
+    <text x="58" y="650.585" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">category     enum (6)</text>
+    <text x="58" y="672.335" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">priority     low … urgent</text>
+    <text x="58" y="694.085" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">description  ≤ 1000 chars</text>
+    <text x="58" y="715.835" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">anonymous    Boolean</text>
+    <text x="58" y="737.585" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">status       pending → resolved</text>
+    <text x="58" y="759.335" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">source       student | public</text>
+    <text x="58" y="781.085" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">contactName / contactEmail</text>
+  </g>
+  <polyline points="230,540 230,470" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="241.07999999999998" y="492.9" width="117.84" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="300" y="510.096" font-size="14" fill="#374151" text-anchor="middle">many : 1 (ref)</text>
+  <g>
+    <rect x="480" y="350" width="360" height="170" rx="12" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2.5"/>
+    <text x="498" y="397.5" font-size="20" font-weight="700" fill="#6D28D9" text-anchor="start">GridFS: images</text>
+    <text x="498" y="420.16" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">images.files</text>
+    <text x="498" y="441.91" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">  metadata.fullName</text>
+    <text x="498" y="463.66" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">  metadata.userId = studentId</text>
+    <text x="498" y="485.41" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">images.chunks  (binary)</text>
+  </g>
+  <polyline points="420,435 480,435" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+  <rect x="415.92" y="403.55" width="68.16" height="22.900000000000002" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="450" y="419.732" font-size="13" fill="#374151" text-anchor="middle">photo id</text>
+  <g>
+    <rect x="480" y="560" width="360" height="140" rx="12" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2.5" stroke-dasharray="9 6"/>
+    <text x="498" y="603.0749999999999" font-size="19" font-weight="700" fill="#B91C1C" text-anchor="start">face-auth users (copy)</text>
+    <text x="498" y="625.385" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">fullName · userId · email</text>
+    <text x="498" y="647.135" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">image · createdAt</text>
+    <text x="498" y="668.885" font-size="15" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">written at sign-up, never read</text>
+  </g>
+  <text x="940" y="45" font-size="26" font-weight="700" fill="#B45309" text-anchor="start">Firebase Realtime Database</text>
+  <g>
+    <rect x="940" y="70" width="760" height="540" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+    <text x="958" y="113.10400000000001" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">/</text>
+    <text x="958" y="136.304" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">├── solve: true | false          ← device</text>
+    <text x="958" y="159.50400000000002" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">├── Threshold</text>
+    <text x="958" y="182.704" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│   ├── value: number              ← admin page</text>
+    <text x="958" y="205.904" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│   └── updatedAt</text>
+    <text x="958" y="229.10399999999998" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">├── lastDetected                   ← current session</text>
+    <text x="958" y="252.30399999999997" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│   ├── check: true | false        ← kiosk</text>
+    <text x="958" y="275.50399999999996" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│   ├── id = studentId</text>
+    <text x="958" y="298.70399999999995" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│   ├── fullName · picture · detectedAt</text>
+    <text x="958" y="321.90399999999994" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│   ├── waste · totalFine · pendingFine</text>
+    <text x="958" y="345.1039999999999" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│   └── month</text>
+    <text x="958" y="368.3039999999999" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│       ├── year · month</text>
+    <text x="958" y="391.5039999999999" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│       ├── waste          ← device adds</text>
+    <text x="958" y="414.7039999999999" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│       ├── finesPending   ← device adds</text>
+    <text x="958" y="437.9039999999999" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│       ├── finesCollected · totalFines</text>
+    <text x="958" y="461.10399999999987" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│       └── weight   (watched by inactive</text>
+    <text x="958" y="484.30399999999986" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">│                     backend processor)</text>
+    <text x="958" y="507.50399999999985" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">├── First · Second                 ← device (debug)</text>
+    <text x="958" y="530.7039999999998" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">└── students</text>
+    <text x="958" y="553.9039999999999" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">    └── {studentId}                ← kiosk copy</text>
+    <text x="958" y="577.1039999999999" font-size="16" fill="#1F2937" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve" style="white-space:pre">        └── monthlyData [ ... ]</text>
+  </g>
+  <polyline points="40,270 20,270 20,870 1320,870 1320,610" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <rect x="639.64" y="848.8" width="480.72" height="42.4" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="880" y="865.996" font-size="14" fill="#374151" text-anchor="middle">logical link: users.studentId = /lastDetected/id</text>
+  <text x="880" y="884.196" font-size="14" fill="#374151" text-anchor="middle">login sync (Mongo → Firebase) · logout sync (Firebase → Mongo)</text>
+  <text x="40" y="948" font-size="16" font-weight="700" fill="#1F2937">Legend</text>
+  <rect x="130" y="930" width="28" height="24" rx="5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+  <text x="168" y="948" font-size="16" fill="#1F2937">MongoDB</text>
+  <rect x="258.48" y="930" width="28" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="296.48" y="948" font-size="16" fill="#1F2937">Firebase Realtime Database</text>
+  <rect x="551.12" y="930" width="28" height="24" rx="5" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2"/>
+  <text x="589.12" y="948" font-size="16" fill="#1F2937">written but unused</text>
+  <line x1="774.64" y1="942" x2="818.64" y2="942" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <text x="828.64" y="948" font-size="16" fill="#1F2937">reference</text>
+  <line x1="940.4" y1="942" x2="984.4" y2="942" stroke="#334155" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+  <text x="994.4" y="948" font-size="16" fill="#1F2937">logical / sync link</text>
+
+</svg>

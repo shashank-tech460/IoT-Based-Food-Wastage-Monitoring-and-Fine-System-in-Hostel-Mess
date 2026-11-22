@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1010" viewBox="0 0 1720 1010" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ahw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1720" height="1010" fill="#FFFFFF"/>
+  <g>
+    <rect x="40" y="40" width="520" height="520" rx="12" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
+  </g>
+  <text x="300" y="80" font-size="22" font-weight="700" fill="#1D4ED8" text-anchor="middle">Main Frontend (React 19)  :5175</text>
+  <g>
+    <rect x="70" y="100" width="460" height="76" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
+    <text x="300" y="132.95" font-size="17" font-weight="700" fill="#1D4ED8" text-anchor="middle">Public pages</text>
+    <text x="300" y="153.51600000000002" font-size="14" fill="#1F2937" text-anchor="middle">Landing · Resources · Login</text>
+  </g>
+  <g>
+    <rect x="70" y="190" width="460" height="76" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
+    <text x="300" y="222.95000000000002" font-size="17" font-weight="700" fill="#1D4ED8" text-anchor="middle">Admin pages</text>
+    <text x="300" y="243.51600000000002" font-size="14" fill="#1F2937" text-anchor="middle">Dashboard · Students · Complaints · Threshold</text>
+  </g>
+  <g>
+    <rect x="70" y="280" width="460" height="76" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
+    <text x="300" y="312.95" font-size="17" font-weight="700" fill="#1D4ED8" text-anchor="middle">Student pages</text>
+    <text x="300" y="333.516" font-size="14" fill="#1F2937" text-anchor="middle">Profile · Waste · Feedback · Payment</text>
+  </g>
+  <g>
+    <rect x="70" y="370" width="460" height="76" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
+    <text x="300" y="402.95" font-size="17" font-weight="700" fill="#1D4ED8" text-anchor="middle">AuthContext + ProtectedRoute</text>
+    <text x="300" y="423.516" font-size="14" fill="#1F2937" text-anchor="middle">JWT in localStorage · role check</text>
+  </g>
+  <g>
+    <rect x="70" y="460" width="460" height="76" rx="8" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2.5"/>
+    <text x="300" y="492.95" font-size="17" font-weight="700" fill="#1D4ED8" text-anchor="middle">Axios</text>
+    <text x="300" y="513.5160000000001" font-size="14" fill="#1F2937" text-anchor="middle">calls /api/...</text>
+  </g>
+  <g>
+    <rect x="640" y="380" width="200" height="100" rx="12" fill="#FFFFFF" stroke="#334155" stroke-width="2.5"/>
+    <text x="740" y="424.52500000000003" font-size="18" font-weight="700" fill="#334155" text-anchor="middle">Vite proxy</text>
+    <text x="740" y="446.485" font-size="15" fill="#1F2937" text-anchor="middle">/api → :5000</text>
+  </g>
+  <polyline points="530,460 640,430" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="920" y="40" width="760" height="700" rx="12" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+  </g>
+  <text x="1300" y="80" font-size="22" font-weight="700" fill="#15803D" text-anchor="middle">Main Backend (Express 5)  :5000</text>
+  <g>
+    <rect x="950" y="100" width="700" height="90" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+    <text x="1300" y="139.525" font-size="18" font-weight="700" fill="#15803D" text-anchor="middle">Middleware</text>
+    <text x="1300" y="161.48499999999999" font-size="15" fill="#1F2937" text-anchor="middle">cors() · express.json() · protect (JWT) · multer (photos)</text>
+  </g>
+  <g>
+    <rect x="950" y="220" width="700" height="90" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+    <text x="1300" y="259.52500000000003" font-size="18" font-weight="700" fill="#15803D" text-anchor="middle">Routers</text>
+    <text x="1300" y="281.485" font-size="15" fill="#1F2937" text-anchor="middle">/api/auth · /api/complaints · /api/images · /api/sync · /api/users</text>
+  </g>
+  <polyline points="1300,190 1300,220" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="950" y="340" width="700" height="90" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+    <text x="1300" y="379.52500000000003" font-size="18" font-weight="700" fill="#15803D" text-anchor="middle">Controllers</text>
+    <text x="1300" y="401.485" font-size="15" fill="#1F2937" text-anchor="middle">authController · complaintController · syncController</text>
+  </g>
+  <polyline points="1300,310 1300,340" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="950" y="460" width="700" height="90" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+    <text x="1300" y="499.52500000000003" font-size="18" font-weight="700" fill="#15803D" text-anchor="middle">Utils / services</text>
+    <text x="1300" y="521.485" font-size="15" fill="#1F2937" text-anchor="middle">generateToken · syncLogin · syncLogout · waste processor (inactive)</text>
+  </g>
+  <polyline points="1300,430 1300,460" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="950" y="580" width="700" height="90" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+    <text x="1300" y="619.525" font-size="18" font-weight="700" fill="#15803D" text-anchor="middle">Models</text>
+    <text x="1300" y="641.4849999999999" font-size="15" fill="#1F2937" text-anchor="middle">User (with monthlyData) · Complaint (Mongoose)</text>
+  </g>
+  <polyline points="1300,550 1300,580" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polyline points="840,430 890,430 890,145 950,145" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <g>
+    <rect x="1060" y="800" width="280" height="110" rx="12" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2.5"/>
+    <text x="1200" y="839.25" font-size="20" font-weight="700" fill="#6D28D9" text-anchor="middle">MongoDB</text>
+    <text x="1200" y="861.91" font-size="15" fill="#1F2937" text-anchor="middle">users · complaints</text>
+    <text x="1200" y="883.66" font-size="15" fill="#1F2937" text-anchor="middle">GridFS images</text>
+  </g>
+  <g>
+    <rect x="1400" y="800" width="280" height="110" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2.5"/>
+    <text x="1540" y="839.25" font-size="20" font-weight="700" fill="#B45309" text-anchor="middle">Firebase RTDB</text>
+    <text x="1540" y="861.91" font-size="15" fill="#1F2937" text-anchor="middle">/lastDetected</text>
+    <text x="1540" y="883.66" font-size="15" fill="#1F2937" text-anchor="middle">(firebase-admin)</text>
+  </g>
+  <polyline points="1200,740 1200,800" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polyline points="1540,740 1540,800" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <g>
+    <rect x="40" y="640" width="520" height="130" rx="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="2.5"/>
+    <text x="300" y="688.9499999999999" font-size="19" font-weight="700" fill="#0F766E" text-anchor="middle">Face Kiosk (React 18)  :5173</text>
+    <text x="300" y="711.26" font-size="15" fill="#1F2937" text-anchor="middle">face-api.js · Firebase listener</text>
+    <text x="300" y="733.01" font-size="15" fill="#1F2937" text-anchor="middle">fetch("http://localhost:5000/api/sync/...")</text>
+  </g>
+  <g>
+    <rect x="640" y="820" width="320" height="100" rx="12" fill="#DCFCE7" stroke="#15803D" stroke-width="2.5"/>
+    <text x="800" y="865.25" font-size="18" font-weight="700" fill="#15803D" text-anchor="middle">Face Server  :5174</text>
+    <text x="800" y="886.1659999999999" font-size="14" fill="#1F2937" text-anchor="middle">GET /api/users · /api/images</text>
+  </g>
+  <polyline points="300,770 300,870 640,870" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="391.1" y="837.25" width="157.8" height="25.5" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="470" y="855.46" font-size="15" fill="#374151" text-anchor="middle">/api proxy → :5174</text>
+  <polyline points="960,870 1060,870" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <polyline points="560,690 920,690" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#ah)"/>
+  <rect x="631.94" y="657.9" width="216.12" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="740" y="675.096" font-size="14" fill="#374151" text-anchor="middle">fetch localhost:5000 (sync)</text>
+  <polyline points="300,40 300,16 1700,16 1700,855 1680,855" fill="none" stroke="#334155" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+  <rect x="1036.96" y="3.9000000000000004" width="526.08" height="24.2" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <text x="1300" y="21.096" font-size="14" fill="#374151" text-anchor="middle">Threshold page writes Firebase /Threshold directly (Firebase JS SDK)</text>
+  <text x="40" y="978" font-size="16" font-weight="700" fill="#1F2937">Legend</text>
+  <rect x="130" y="960" width="28" height="24" rx="5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="168" y="978" font-size="16" fill="#1F2937">Web frontend (React)</text>
+  <rect x="370.8" y="960" width="28" height="24" rx="5" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+  <text x="408.8" y="978" font-size="16" fill="#1F2937">Backend services (Node.js)</text>
+  <rect x="663.44" y="960" width="28" height="24" rx="5" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+  <text x="701.44" y="978" font-size="16" fill="#1F2937">Face kiosk (face-api.js)</text>
+  <rect x="938.8000000000001" y="960" width="28" height="24" rx="5" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+  <text x="976.8000000000001" y="978" font-size="16" fill="#1F2937">MongoDB</text>
+  <rect x="1067.2800000000002" y="960" width="28" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="1105.2800000000002" y="978" font-size="16" fill="#1F2937">Firebase Realtime Database</text>
+  <line x1="1359.92" y1="972" x2="1403.92" y2="972" stroke="#334155" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+  <text x="1413.92" y="978" font-size="16" fill="#1F2937">direct to Firebase</text>
+
+</svg>
